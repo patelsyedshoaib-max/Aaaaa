@@ -1,0 +1,6 @@
+{
+  "name": "YOS MEN'S WEAR – Digital Stamp Card",
+  "description": "Luxury digital loyalty stamp card system and member portal for YOS MEN'S WEAR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
